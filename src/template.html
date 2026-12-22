@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supercell</title>
+<meta name="claude:search" content="Supercell: a 3D severe weather demo for faculty. Read the wind on a Doppler radar, find the storm that is rotating, draw a tornado warning, then fly into the storm and see who was covered. Runs as a coach or as an exam with an instructor's report.">
+<meta name="description" content="Read Doppler radar, find the rotating storm, draw a tornado warning, then fly into the storm. A 3D faculty demo with coach and exam modes.">
+<style>/*CSS*/</style>
+</head>
+<body data-state="load">
+<canvas id="gl" role="img" aria-label="3D view of storms over farmland. The controls beside it work without the picture."></canvas>
+<div id="marks" aria-hidden="true"></div>
+<div id="veil" aria-hidden="true"></div>
+<p id="loading" role="status">Building the storm</p>
+<main id="title"></main>
+<header id="top"><b class="brand">Supercell</b><span id="mode"></span><ol id="steps" aria-label="Progress"></ol><span class="sp"></span><span id="clock" role="timer"></span><button data-act="sound" class="q" id="snd" aria-pressed="true">Sound on</button><button data-act="about" class="q">About</button><button data-act="home" class="q">Exit</button></header>
+<div id="tools" role="group" aria-label="Map controls"></div>
+<div id="cap" role="status"></div>
+<section id="panel" aria-label="Your work"></section>
+<section id="sheet" aria-label="Results"></section>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mh" hidden><article></article></div>
+<script>/*JS*/</script>
+</body>
+</html>
