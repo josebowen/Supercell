@@ -34,7 +34,7 @@ const views = {
   d() { SC.path(null); SC.box(M.box(S.w)); load2(S.v.sc, S.R); SC.box(M.box(S.w)); SC.radar(0); SC.cloud(1); SC.go('near', 0); show('#sheet', `<h2>Part D. The phone rings</h2><p>Your warning has been out for twenty minutes. The emergency manager in ${esc(scNow.towns[0].name)} is on the line:</p><p style="font-size:25px;font-weight:700;line-height:1.3">“${CALLER}”</p><p>The latest scan still shows strong rotation, about the same as before. Write two or three sentences back. <b>4 points</b>, read by the instructor.</p><label for="tx"><b>Your reply</b></label><textarea id="tx" maxlength="900">${esc(S.text)}</textarea><p class="msg" id="nm" role="status"></p><div class="row"><button class="pri" data-act="lock">Submit the exam</button></div>`, 'half'); const t = $('#tx'); t.oninput = () => { S.text = t.value; }; t.onpaste = () => { S.paste++; log('Pasted into the reply'); }; },
   sub() { load2(S.v.sc, S.R); SC.radar(0); SC.cloud(1); SC.go('title', 0); show('#sheet', `<h2>Submitted</h2><p>In a real exam the student stops here and sees nothing more.</p><p>This is a faculty demo, so you can open the report the instructor would get, or watch what the storm did.</p><div class="row"><button class="pri" data-act="report">Open the instructor's report</button>${S.w ? '<button data-act="watch">Watch what happened</button>' : ''}</div>`, 'half'); },
 };
-const load2 = (sc, R) => { if (scNow !== sc || SC.min) load(sc, R); };
+const load2 = (sc, R) => { if (scNow !== sc || SC.sc !== sc || SC.min) load(sc, R); };
 const pinG = () => ({ x: S.pin[0], y: S.pin[1], cls: 'pin', btn: 1, lab: 'Your guess. Move with the arrow keys', h: '<b>Tornado?</b>', move(x, y) { this.x = x; this.y = y; S.pin = [x, y]; } });
 
 // ---------- A. read the wind
